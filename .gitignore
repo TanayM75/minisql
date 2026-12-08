@@ -1,0 +1,5 @@
+build/
+*.class
+*.db
+*.wal
+.DS_Store
